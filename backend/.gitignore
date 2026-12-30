@@ -1,0 +1,30 @@
+# Build artifacts
+bin/
+obj/
+*.user
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.swp
+.idea/
+
+# Secrets — NEVER commit these
+appsettings.Development.json
+appsettings.Production.json
+*.pfx
+*.p12
+
+# Uploaded files
+uploads/
+
+# Logs
+logs/
+
+# dotnet tools
+.config/
+
+# OS
+.DS_Store
+Thumbs.db

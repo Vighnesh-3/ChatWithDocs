@@ -1,0 +1,30 @@
+# Secrets
+**/appsettings.Development.json
+**/appsettings.Production.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+
+# .NET
+**/bin/
+**/obj/
+*.user
+.vs/
+
+# Node
+**/node_modules/
+**/dist/
+
+# App data
+**/uploads/
+**/logs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
